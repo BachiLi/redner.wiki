@@ -41,8 +41,16 @@ make install -j 8
 Now you are ready to begin the tutorial.
 
 ## Tutorial 1: Optimizing the vertices of a single triangle
-Let's begin by using redner to do a simple task: given a target image, find the three vertex positions of a triangle that is closest to the target.
-The full code of this can be downloaded at 
+Let's begin by using redner to do a simple task:
+Given a target image that looks like this:
+
+![](https://user-images.githubusercontent.com/951021/52171824-787f4c00-2731-11e9-9781-2ca142019118.png)
+
+And an initial guess that looks like this:
+
+![](https://user-images.githubusercontent.com/951021/52171937-cac16c80-2733-11e9-810b-0f4b31ae057f.png)
+
+We want to iteratively refine the guess to find the three vertex positions of a triangle that is closest to the target. The full code of this can be downloaded at 
 https://github.com/BachiLi/redner/blob/master/tutorials/01_optimize_single_triangle.py
 
 We first render a target image using redner, then perturb the three vertices and optimize to match the target.
@@ -146,3 +154,72 @@ pyredner.imwrite(img.cpu(), 'results/optimize_single_triangle/target.exr')
 pyredner.imwrite(img.cpu(), 'results/optimize_single_triangle/target.png')
 ```
 This is how our target looks like:
+
+![](https://user-images.githubusercontent.com/951021/52171824-787f4c00-2731-11e9-9781-2ca142019118.png)
+
+Now we read back the target image we just saved, and copy to GPU if necessary:
+```Python
+target = pyredner.imread('results/optimize_single_triangle/target.exr')
+if pyredner.get_use_gpu():
+    target = target.cuda()
+```
+
+Next we want to produce the initial guess. We do this by perturb the scene.
+```Python
+shape_triangle.vertices = torch.tensor(\
+    [[-2.0,1.5,0.3], [0.9,1.2,-0.3], [-0.4,-1.4,0.2]],
+    device = pyredner.get_device(),
+    requires_grad = True) # Set requires_grad to True since we want to optimize this
+```
+We need to serialize the scene again to get the new arguments. We then render our initial guess
+```Python
+scene_args = pyredner.RenderFunction.serialize_scene(\
+    scene = scene,
+    num_samples = 16,
+    max_bounces = 1)
+# Render the initial guess
+img = render(1, *scene_args)
+# Save the image
+pyredner.imwrite(img.cpu(), 'results/optimize_single_triangle/init.png')
+```
+
+This is how the initial guess looks like:
+
+![](https://user-images.githubusercontent.com/951021/52171937-cac16c80-2733-11e9-810b-0f4b31ae057f.png)
+
+Now we want to refine the initial guess using gradient-based optimization. We use PyTorch's optimizer to do this. 
+```Python
+optimizer = torch.optim.Adam([shape_triangle.vertices], lr=5e-2)
+```
+We run 200 Adam iterations
+```Python
+for t in range(200):
+    print('iteration:', t)
+    optimizer.zero_grad()
+    # Forward pass: render the image
+    scene_args = pyredner.RenderFunction.serialize_scene(\
+        scene = scene,
+        num_samples = 4, # We use less samples in the Adam loop.
+        max_bounces = 1)
+    # Important to use a different seed every iteration, otherwise the result
+    # would be biased.
+    img = render(t+1, *scene_args)
+    # Compute the loss function. Here it is L2.
+    loss = (img - target).pow(2).sum()
+
+    # Backpropagate the gradients.
+    loss.backward()
+
+    # Take a gradient descent step.
+    optimizer.step()
+```
+
+After 200 iterations, our image becomes quite similar to the target:
+
+![](https://user-images.githubusercontent.com/951021/52171977-85ea0580-2734-11e9-8960-647bfd36e38c.png)
+
+We can generate a video visualizing the iterations:
+
+![](https://user-images.githubusercontent.com/951021/52172010-0dd00f80-2735-11e9-8589-a1faf2c0f74d.gif)
+
+And this concludes our first tutorial!
