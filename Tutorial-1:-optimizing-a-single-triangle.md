@@ -1,4 +1,3 @@
-## Tutorial 1: Optimizing the vertices of a single triangle
 Let's begin by using redner to do a simple task:
 Given a target image that looks like this:
 
