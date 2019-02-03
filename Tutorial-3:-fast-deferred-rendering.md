@@ -14,7 +14,7 @@ The beginning of the scene setup is identical to the previous tutorial, except t
 ```Python
 scene = pyredner.Scene(cam, shapes, materials, area_lights = [], envmap = None)
 ```
-When we serialize the scene, we specify an optional argument "channels", which is used for dictating the output of redner. In addition to color (radiance), redner supports various attributes such as the alpha values (1 if the pixel is foreground, 0 if the pixel is background), depth, position, normal, albedo, etc (see https://github.com/BachiLi/redner/blob/master/channels.h for the full list). Importantly, these outputs are still differentiable with respect to all scene parameters. Here we ask redner to output the position, shading normal, and the diffuse albedo.
+When we serialize the scene, we specify an optional argument "channels", which is used for dictating the output of redner. In addition to color (radiance), redner supports various attributes such as the alpha values (1 if the pixel is foreground, 0 if the pixel is background), depth, position, normal, albedo, etc (see https://github.com/BachiLi/redner/blob/master/channels.h for the full list). Importantly, all these outputs are still differentiable with respect to all scene parameters. Here we ask redner to output the position, shading normal, and the diffuse albedo.
 ```Python
 scene_args = pyredner.RenderFunction.serialize_scene(\
     scene = scene,
@@ -26,7 +26,7 @@ scene_args = pyredner.RenderFunction.serialize_scene(\
 render = pyredner.RenderFunction.apply
 g_buffer = render(0, *scene_args)
 ```
-Now, since we specified the outputs to be position, normal, and albedo, g_buffer is a 9-channels image
+Now, since we specified the outputs to be position, normal, and albedo, g_buffer is a 9-channels image.
 We extract the G-buffer as follow
 ```Python
 pos = g_buffer[:, :, :3]
