@@ -8,4 +8,57 @@ where the initial guess is
 
 ![](https://user-images.githubusercontent.com/951021/52172354-a1a4da00-273b-11e9-9a8a-09e004b026fc.png)
 
-The beginning of the 
+The full source code is here: https://github.com/BachiLi/redner/blob/master/tutorials/03_fast_deferred_rendering.py
+
+The beginning of the scene setup is identical to the previous tutorial, except this time we don't setup any light sources:
+```Python
+scene = pyredner.Scene(cam, shapes, materials, area_lights = [], envmap = None)
+```
+When we serialize the scene, we specify an optional argument "channels", which is used for dictating the output of redner. In addition to color (radiance), redner supports various attributes such as the alpha values (1 if the pixel is foreground, 0 if the pixel is background), depth, position, normal, albedo, etc (see https://github.com/BachiLi/redner/blob/master/channels.h for the full list). Importantly, these outputs are still differentiable with respect to all scene parameters. Here we ask redner to output the position, shading normal, and the diffuse albedo.
+```Python
+scene_args = pyredner.RenderFunction.serialize_scene(\
+    scene = scene,
+    num_samples = 16, # Still need some samples for anti-aliasing
+    max_bounces = 0, # Set to 0 to avoid path tracing
+    channels = [redner.channels.position,
+                redner.channels.shading_normal,
+                redner.channels.diffuse_reflectance])
+render = pyredner.RenderFunction.apply
+g_buffer = render(0, *scene_args)
+```
+Now, since we specified the outputs to be position, normal, and albedo, g_buffer is a 9-channels image
+We extract the G-buffer as follow
+```Python
+pos = g_buffer[:, :, :3]
+normal = g_buffer[:, :, 3:6]
+albedo = g_buffer[:, :, 6:9]
+```
+To render the G-buffer into final image in PyTorch, we define the following function:
+```Python
+def deferred_render(pos, normal, albedo):
+    # We assume a point light at the camera origin (0, 30, 200)
+    # The lighting consists of a geometry term cos/d^2, and the light intensity
+    light_pos = torch.tensor([0.0, 30.0, 200.0], device = pyredner.get_device())
+    light_pos = light_pos.view(1, 1, 3)
+    light_intensity = torch.tensor([4000.0, 4000.0, 4000.0], device = pyredner.get_device())
+    light_intensity = light_intensity.view(1, 1, 3)
+    light_dir = light_pos - pos
+    # the d^2 term:
+    light_dist_sq = torch.sum(light_dir * light_dir, 2, keepdim = True)
+    light_dist = torch.sqrt(light_dist_sq)
+    # Normalize light direction
+    light_dir = light_dir / light_dist
+    dot_l_n = torch.sum(light_dir * normal, 2, keepdim = True)
+    return light_intensity * dot_l_n / light_dist_sq 
+```
+
+Then we can just call
+```Python
+img = deferred_render(pos, normal, albedo)
+```
+To obtain the final image.
+
+The rest of the code is similar to the previous tutorial.
+
+Here is our final optimized image:
+
