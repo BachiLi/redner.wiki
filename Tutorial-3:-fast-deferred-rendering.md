@@ -33,6 +33,13 @@ pos = g_buffer[:, :, :3]
 normal = g_buffer[:, :, 3:6]
 albedo = g_buffer[:, :, 6:9]
 ```
+
+The G-buffers look like the following (with some normalization applied):
+
+![](https://user-images.githubusercontent.com/951021/52177579-05a5bd80-2791-11e9-83c7-05923b066938.png)
+![](https://user-images.githubusercontent.com/951021/52177578-05a5bd80-2791-11e9-8fd3-68f4aa45242d.png)
+![](https://user-images.githubusercontent.com/951021/52177577-05a5bd80-2791-11e9-9fb7-eaaa0d1466d0.png)
+
 To render the G-buffer into final image in PyTorch, we define the following function:
 ```Python
 def deferred_render(pos, normal, albedo):
