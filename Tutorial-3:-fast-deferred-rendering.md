@@ -56,7 +56,7 @@ Then we can just call
 ```Python
 img = deferred_render(pos, normal, albedo)
 ```
-To obtain the final image.
+to obtain the final image.
 
 The rest of the code is similar to the previous tutorial.
 
