@@ -2,11 +2,11 @@ Redner renders the images using the path tracing algorithm. While it generates p
 
 This tutorial perform a similar task compared to the previous one. We again want to estimate the pose of a teapot. The target image is
 
-![](https://user-images.githubusercontent.com/951021/52172348-8d60dd00-273b-11e9-9a7e-76dcc0cb6bd1.png)
+![](https://user-images.githubusercontent.com/951021/52172565-3f020d00-2740-11e9-8a39-1459ccc52015.png)
 
 where the initial guess is
 
-![](https://user-images.githubusercontent.com/951021/52172354-a1a4da00-273b-11e9-9a8a-09e004b026fc.png)
+![](https://user-images.githubusercontent.com/951021/52172567-4de8bf80-2740-11e9-8558-72bcdd6e8432.png)
 
 The full source code is here: https://github.com/BachiLi/redner/blob/master/tutorials/03_fast_deferred_rendering.py
 
@@ -62,8 +62,8 @@ The rest of the code is similar to the previous tutorial.
 
 Here is our final optimized image:
 
-![](https://user-images.githubusercontent.com/951021/52172451-63101f00-273d-11e9-9702-6c860a833203.png)
+![](https://user-images.githubusercontent.com/951021/52172573-89838980-2740-11e9-9644-0fd289b83490.png)
 
 And here is the optimization video:
 
-![](https://user-images.githubusercontent.com/951021/52172461-7de29380-273d-11e9-8b27-fee3a180256b.gif)
+![](https://user-images.githubusercontent.com/951021/52172577-9acc9600-2740-11e9-8893-ab0b65152fee.gif)
