@@ -3,6 +3,7 @@ In this tutorial we will learn a few more advanced features of redner, through a
 * How to generate smooth vertex normals
 * How to apply environment lighting
 * How to apply mesh operations (rotation and translation in this case) in PyTorch
+The full source code can be downloaded at https://github.com/BachiLi/redner/blob/master/tutorials/02_pose_estimation.py
 
 Like first tutorial, we first render a target image:
 
