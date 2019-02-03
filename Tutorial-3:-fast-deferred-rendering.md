@@ -62,3 +62,8 @@ The rest of the code is similar to the previous tutorial.
 
 Here is our final optimized image:
 
+![](https://user-images.githubusercontent.com/951021/52172451-63101f00-273d-11e9-9702-6c860a833203.png)
+
+And here is the optimization video:
+
+![](https://user-images.githubusercontent.com/951021/52172461-7de29380-273d-11e9-8b27-fee3a180256b.gif)
