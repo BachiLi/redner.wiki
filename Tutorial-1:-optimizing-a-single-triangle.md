@@ -1,4 +1,4 @@
-Let's begin by using redner to do a simple task:
+Let's begin by using redner to do a simple task.
 Given a target image that looks like this:
 
 ![](https://user-images.githubusercontent.com/951021/52171824-787f4c00-2731-11e9-9781-2ca142019118.png)
