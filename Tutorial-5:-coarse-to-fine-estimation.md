@@ -24,6 +24,7 @@ The target looks like the following:
 ![](https://user-images.githubusercontent.com/951021/52218652-175a9400-2869-11e9-9337-e42d8e291477.png)
 
 (For graphics people: redner automatically disable caustics light path because their derivatives are too noisy. We use an approach similar to the Arnold renderer by always taking the maximum roughness along the light path.)
+
 Now let's generate an initial guess by perturbing the reference. Let's set all the diffuse color to gray by manipulating material.diffuse_reflectance. We also store all the material variables to optimize in a list.
 ```Python
 material_vars = []
