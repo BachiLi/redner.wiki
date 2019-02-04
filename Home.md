@@ -4,3 +4,4 @@
 ### [[Tutorial 1: optimizing a single triangle]]
 ### [[Tutorial 2: pose estimation]]
 ### [[Tutorial 3: fast deferred rendering]]
+### [[Tutorial 4: coarse-to-fine estimation]]
