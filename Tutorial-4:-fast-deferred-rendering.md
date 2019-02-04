@@ -8,7 +8,7 @@ where the initial guess is
 
 ![](https://user-images.githubusercontent.com/951021/52172567-4de8bf80-2740-11e9-8558-72bcdd6e8432.png)
 
-The full source code is here: https://github.com/BachiLi/redner/blob/master/tutorials/03_fast_deferred_rendering.py
+The full source code is here: https://github.com/BachiLi/redner/blob/master/tutorials/04_fast_deferred_rendering.py
 
 The beginning of the scene setup is identical to the previous tutorial, except this time we don't setup any light sources:
 ```Python
