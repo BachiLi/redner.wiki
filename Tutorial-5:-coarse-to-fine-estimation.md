@@ -4,6 +4,9 @@ This time we will learn the following through a Cornell box example
 * Coarse to fine estimation with a Gaussian pyramid loss
 * Incorporate box constraints in your optimizer
 
+The full source code is here:
+https://github.com/BachiLi/redner/blob/master/tutorials/05_coarse_to_fine_estimation.py
+
 In addition to Wavefront obj file, redner also supports loading from a Mitsuba scene file. Currently we only support a limited amount of features. In particular we only support two kinds of materials: diffuse and roughplastic. Note that the "alpha" values in roughplastic is the square root of the roughness. See cbox.xml for how a Mitsuba scene file should look like. We can load a scene using pyredner.load_mitsuba() utility, and render it as usual. This will be our target this time.
 
 ```Python
