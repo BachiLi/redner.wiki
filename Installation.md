@@ -3,7 +3,7 @@ Redner is expected to be used together with [PyTorch](https://pytorch.org). Most
 Next, install pybind11, PyTorch, numpy, scikit-image using conda:
 ```
 conda install pybind11
-conda install pytorch-nightly -c pytorch
+conda install pytorch -c pytorch
 conda install numpy
 conda install scikit-image
 ```
