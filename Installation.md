@@ -37,7 +37,7 @@ ccmake ..
 make install -j 8
 ```
 
-Finally, make sure your ```LD_LIBRARYPATH``` environment variable points to the directories of Embree and OptiX runtimes. For Embree the default is ```/usr/local/lib``` and for OptiX it is ```/path/to/NVIDIA-OptiX-SDK-ver-linux64/lib64```.
+Finally, make sure your ```LD_LIBRARY_PATH``` environment variable points to the directories of Embree and OptiX runtimes. For Embree the default is ```/usr/local/lib``` and for OptiX it is ```/path/to/NVIDIA-OptiX-SDK-ver-linux64/lib64```.
 
 If you still have trouble installing, and you are using Unix systems, consider using the dockerfiles we provided. Following is the instructions for using the dockerfiles.
 
