@@ -33,4 +33,64 @@ ccmake ..
 make install -j 8
 ```
 
+If you still have trouble installing, and you are using Unix systems, consider using the dockerfiles we provided. Following is the instructions for using the dockerfiles.
+
+## Docker environment
+We provide two dockerfiles for cpu and gpu modes.
+
+**Unfortunately, for the gpu dockerfile, we cannot provide a Docker image due to the NVIDIA Optix license.** Users need to agree the license and download [it](https://developer.nvidia.com/optix) to `dockerfiles/dependencies/`. Note that, the dockerfiles have `OPTIX_VERSION=5.1.0`. Remember to change it in the dockerfiles if you use a different version of Optix, 
+
+### Docker environment requirement
+- CUDA driver 10.x
+- NVIDIA driver 418.x
+- NVIDIA Optix 5.1.0
+
+The docker images are tested on 
+- CUDA driver 10.1
+- NVIDIA driver 418.67
+- GeForce RTX 2060
+- Intel(R) Xeon(R) W-2133 CPU @ 3.60GHz (model: 85)
+
+### Build a Docker image
+```bash
+$ git clone --recurse-submodules git@github.com:BachiLi/redner.git
+
+# Download NVIDIA Optix 5.1.0 and unpack to the corresponding directory. 
+$ mv {optix_library} redner/dockerfiles/dependencies/
+$ ls redner/dockerfiles/dependencies/
+NVIDIA-OptiX-SDK-5.1.0-linux64
+
+# Build the image
+$ cd redner
+
+# CPU version. This may take 30 min.
+$ docker build -t username/redner:cpu -f cpu.Dockerfile .
+# GPU version. This may take 40 min.
+$ docker build -t username/redner:gpu -f gpu.Dockerfile .
+
+# NOTE: the build process is very CPU heavy. It will use all your cores. 
+#       Do not build multiple images at the same time unless you have more 
+#       than 8 cores. On 6 cores, it may freeze the computer.
+```
+
+### Using the Docker image
+```bash
+# Start a shell in your container. 
+
+# CPU version
+docker run --cap-add=SYS_PTRACE --security-opt seccomp=unconfined -it --rm -v /your-path-to/redner:/app -w /app  username/redner:cpu /bin/bash
+# GPU version
+docker run --runtime=nvidia --cap-add=SYS_PTRACE --security-opt seccomp=unconfined -it --rm -v /your-path-to/redner:/app -w /app  username/redner:gpu /bin/bash
+
+$ pwd
+/app
+# Test the setup
+$ python -c 'import redner'
+
+# Run some test
+$ cd tests
+$ python test_two_triangles.py
+# Check your result in redner/tests/results/test_two_triangles/
+```
+
 Now you are ready to begin the tutorial.
