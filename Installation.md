@@ -19,23 +19,14 @@ Now you can clone the redner repository and all the submodules:
 git clone --recursive https://github.com/BachiLi/redner.git
 ```
 
-Next, use CMake to generate makefiles. You may need to provide cmake the following variables for it to find the dependencies:
-```
-Python_INCLUDE_DIRS
-Python_LIBRARIES
-EMBREE_INCLUDE_PATH
-EMBREE_LIBRARY
-CUDA_TOOLKIT_ROOT_DIR
-THRUST_INCLUDE_DIR
-OptiX_INSTALL_DIR
-```
-I recommend using ccmake to configure:
+Next, use CMake to generate makefiles, e.g.,
 ```
 mkdir build
 cd build
-ccmake ..
+cmake .. -DEMBREE_ISPC_SUPPORT=false -DEMBREE_TUTORIALS=false -DOptiX_INSTALL_DIR=/path/to/NVIDIA-OptiX-SDK-${OPTIX_VERSION}-linux64
 make install -j 8
 ```
+or you can use ccmake to configure the variables.
 
 Finally, make sure your ```LD_LIBRARY_PATH``` environment variable points to the directories of Embree and OptiX runtimes. For Embree the default is ```/usr/local/lib``` and for OptiX it is ```/path/to/NVIDIA-OptiX-SDK-ver-linux64/lib64```.
 
