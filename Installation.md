@@ -8,6 +8,8 @@ conda install numpy
 conda install scikit-image
 ```
 
+Next, install openexr using your favorite package manager. If you are on MacOS I recommend using homebrew (```brew install openexr```). For Ubuntu you use apt-get install libopenexr-dev.
+
 Redner has both CPU and GPU backends. If you want to use the GPU backend, you need to download and install [CUDA 10](https://developer.nvidia.com/cuda-downloads) and [optix](https://developer.nvidia.com/optix).
 
 Now you can clone the redner repository and all the submodules:
