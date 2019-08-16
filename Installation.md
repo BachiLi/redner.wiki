@@ -1,4 +1,4 @@
-Redner is expected to be used together with [PyTorch](https://pytorch.org). Most of the code is written in C++, and we use [pybind11](https://github.com/pybind/pybind11) to interface with Python. To install redner, you need to first install [CMake](https://cmake.org) and [Miniconda](https://conda.io/en/latest/miniconda.html) (optional but recommended). Redner is tested under gcc 7 and clang 7 in Mac OS and Linux. There is a preliminary support for windows, see https://github.com/BachiLi/redner/pull/11.
+Redner is expected to be used together with [PyTorch](https://pytorch.org). Most of the code is written in C++, and we use [pybind11](https://github.com/pybind/pybind11) to interface with Python. To install redner, you need to first install [CMake](https://cmake.org) with version > 3.12 and [Miniconda](https://conda.io/en/latest/miniconda.html) (optional but recommended). Redner is tested under gcc 7 and clang 7 in Mac OS and Linux. There is a preliminary support for windows, see https://github.com/BachiLi/redner/pull/11.
 
 Next, install pybind11, PyTorch, numpy, scikit-image using conda:
 ```
@@ -9,6 +9,8 @@ conda install scikit-image
 ```
 
 Next, install openexr using your favorite package manager. If you are on MacOS I recommend using homebrew (```brew install openexr```). For Ubuntu use ```apt-get install libopenexr-dev```.
+
+Redner depends on [Embree](https://github.com/embree/embree), a CPU-based ray tracing library. You can install Embree seperately, or redner's CMake installation will automatically build Embree from the submodule and install it.
 
 Redner has both CPU and GPU backends. If you want to use the GPU backend, you need to download and install [CUDA 10](https://developer.nvidia.com/cuda-downloads) and [optix](https://developer.nvidia.com/optix).
 
