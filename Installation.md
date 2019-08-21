@@ -53,9 +53,7 @@ The docker images are tested on
 $ git clone --recurse-submodules git@github.com:BachiLi/redner.git
 
 # Download NVIDIA Optix 5.1.0 and unpack to the corresponding directory. 
-$ mv {optix_library} redner/dockerfiles/dependencies/
-$ ls redner/dockerfiles/dependencies/
-NVIDIA-OptiX-SDK-5.1.0-linux64
+$ mv {optix_library} redner
 
 # Build the image
 $ cd redner
