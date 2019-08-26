@@ -1,10 +1,9 @@
 Redner is expected to be used together with [PyTorch](https://pytorch.org). Most of the code is written in C++, and we use [pybind11](https://github.com/pybind/pybind11) to interface with Python. To install redner, you need to first install [CMake](https://cmake.org) with version >= 3.13 and [Miniconda](https://conda.io/en/latest/miniconda.html) (optional but recommended). Redner is tested under gcc 7 and clang 7 in Mac OS and Linux. There is a preliminary support for windows, see https://github.com/BachiLi/redner/pull/11.
 
-Next, install pybind11, PyTorch, numpy, scikit-image using conda:
+Next, install pybind11, PyTorch, scikit-image using conda:
 ```
 conda install pybind11
 conda install pytorch -c pytorch
-conda install numpy
 conda install scikit-image
 ```
 
