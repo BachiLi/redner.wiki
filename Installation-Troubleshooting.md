@@ -93,7 +93,7 @@ If you're building redner with CUDA, you'll need to also install the NVIDIA Opti
 
 ## Instructions for Installing NVIDIA Optix Ray Tracing Enging
 
-Downloading Optix requires an NVIDIA developer account. Register [here](https://developer.nvidia.com/optix). Once registered, download the Optix library. Our code has been tested on Optix 5.1 and Optix 6.0. Please note the minimum requirements for the NVIDIA Graphics Driver requirements before downloading the library.
+Downloading Optix requires an NVIDIA developer account. Register [here](https://developer.nvidia.com/optix). Once registered, download the Optix library. Our code has been tested on Optix 5.1, 6.0, and 6.5. NVIDIA dropped the support of optix prime since 7.0 so we don't support OptiX 7.0 yet. Please note the minimum requirements for the NVIDIA Graphics Driver requirements before downloading the library.
 
 Once downloaded, run the script:
 
