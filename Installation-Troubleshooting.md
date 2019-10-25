@@ -242,7 +242,7 @@ To make a new python environment, run:
 
 ```shell
 python<VERSION> -m venv /path/to/new/virtual/environment
-source /path/to/new/virtual/environment
+source /path/to/new/virtual/environment/bin/activate
 pip install numpy scikit-image torch torchvision
 ```
 
