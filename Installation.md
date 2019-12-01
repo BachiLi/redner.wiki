@@ -39,7 +39,7 @@ $ cd redner
 
 # CPU version.
 $ docker build -t username/redner:cpu -f manylinux.Dockerfile .
-# GPU version. This may take 40 min.
+# GPU version.
 $ docker build -t username/redner:gpu -f manylinux-gpu.Dockerfile .
 
 # NOTE: the build process is very CPU heavy. It will use all your cores. 
