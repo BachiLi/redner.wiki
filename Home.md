@@ -3,7 +3,8 @@
 ### [[Installation]]
 ## New Tutorials
 ### Hello Redner!  
-https://colab.research.google.com/drive/1CmEcEZY6aSHxBxXneUoZbppv0XQhtTol (PyTorch)
+https://colab.research.google.com/drive/1CmEcEZY6aSHxBxXneUoZbppv0XQhtTol (PyTorch)  
+https://colab.research.google.com/drive/1_5JHTPv8MP6AOICjfgywFGLunPM7Cxtb (TensorFlow)
 
 ## Old Tutorials
 ### [[Tutorial 1: optimizing a single triangle]]
