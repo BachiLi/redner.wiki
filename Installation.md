@@ -1,5 +1,5 @@
 ## Install through pip
-With PyTorch (any version >= 1.0) or TensorFlow (version 1.14.0) installed, do
+With PyTorch (any version >= 1.0) or TensorFlow (version >= 2.0) installed, do
 ```
 pip install redner-gpu
 ```
