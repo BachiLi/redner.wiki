@@ -10,7 +10,7 @@ pip install redner
 
 ## Build from source
 
-With PyTorch (any version >= 1.0) or TensorFlow (version 1.14.0) installed, first, install pybind11 and scikit-image (e.g. `conda install pybind11 scikit-image`). Next, make sure you have CMake (https://cmake.org) with version >= 3.13 installed. 
+With PyTorch (any version >= 1.0) or TensorFlow (version >= 2.0) installed, first, install pybind11 and scikit-image (e.g. `conda install pybind11 scikit-image`). Next, make sure you have CMake (https://cmake.org) with version >= 3.13 installed. 
 
 Now you can clone the redner repository and all the submodules:
 ```
