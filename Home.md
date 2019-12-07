@@ -1,15 +1,16 @@
 **Redner** is a differentiable renderer. It takes a 3D scene, including geometry, materials, camera, light sources, represented by PyTorch/TensorFlow tensors, and outputs an image, also represented as a PyTorch/TensorFlow tensor. It provides necessary machinery for correctly propagating the gradients of the output image to the scene parameters. For the theory behind redner, please consult our paper ["Differentiable Monte Carlo Ray Tracing through Edge Sampling"](https://people.csail.mit.edu/tzumao/diffrt/). This page is a tutorial for using redner. It is still work in progress. Please let us know what to improve through email (tzumao@mit.edu) or Github issues.
 
 ### [[Installation]]
-## New Tutorials
+## New Tutorials with Google Colab
 ### Hello redner!  
 How to load an object and render it in redner.
-https://colab.research.google.com/drive/1CmEcEZY6aSHxBxXneUoZbppv0XQhtTol (PyTorch)  
-https://colab.research.google.com/drive/1_5JHTPv8MP6AOICjfgywFGLunPM7Cxtb (TensorFlow)
+[PyTorch](https://colab.research.google.com/drive/1CmEcEZY6aSHxBxXneUoZbppv0XQhtTol)
+[TensorFlow](https://colab.research.google.com/drive/1_5JHTPv8MP6AOICjfgywFGLunPM7Cxtb)
 
 ### Pose estimation
 How to optimize the pose of an object using redner.
-https://colab.research.google.com/drive/1mFX-xIajaRBHxpXA6xyulXoilIAKQKqV (PyTorch)
+[PyTorch](https://colab.research.google.com/drive/1mFX-xIajaRBHxpXA6xyulXoilIAKQKqV)
+[TensorFlow](https://colab.research.google.com/drive/1hvAwlqDaSNnnLCDP8WGMpQRdbB37-jtU)
 
 ## Old Tutorials
 ### [[Tutorial 1: optimizing a single triangle]]
