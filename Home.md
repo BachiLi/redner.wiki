@@ -3,12 +3,12 @@
 ### [[Installation]]
 ## New Tutorials with Google Colab
 ### Hello redner!  
-How to load an object and render it in redner.
+How to load an object and render it in redner.  
 [PyTorch](https://colab.research.google.com/drive/1CmEcEZY6aSHxBxXneUoZbppv0XQhtTol)
 [TensorFlow](https://colab.research.google.com/drive/1_5JHTPv8MP6AOICjfgywFGLunPM7Cxtb)
 
 ### Pose estimation
-How to optimize the pose of an object using redner.
+How to optimize the pose of an object using redner.  
 [PyTorch](https://colab.research.google.com/drive/1mFX-xIajaRBHxpXA6xyulXoilIAKQKqV)
 [TensorFlow](https://colab.research.google.com/drive/1hvAwlqDaSNnnLCDP8WGMpQRdbB37-jtU)
 
