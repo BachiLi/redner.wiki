@@ -7,6 +7,10 @@ How to load an object and render it in redner.
 https://colab.research.google.com/drive/1CmEcEZY6aSHxBxXneUoZbppv0XQhtTol (PyTorch)  
 https://colab.research.google.com/drive/1_5JHTPv8MP6AOICjfgywFGLunPM7Cxtb (TensorFlow)
 
+### Pose estimation
+How to optimize the pose of an object using redner.
+https://colab.research.google.com/drive/1mFX-xIajaRBHxpXA6xyulXoilIAKQKqV (PyTorch)
+
 ## Old Tutorials
 ### [[Tutorial 1: optimizing a single triangle]]
 ### [[Tutorial 2: pose estimation]]
