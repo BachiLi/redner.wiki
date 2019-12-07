@@ -12,6 +12,10 @@ How to optimize the pose of an object using redner.
 [PyTorch](https://colab.research.google.com/drive/1mFX-xIajaRBHxpXA6xyulXoilIAKQKqV)
 [TensorFlow](https://colab.research.google.com/drive/1hvAwlqDaSNnnLCDP8WGMpQRdbB37-jtU)
 
+### Fast local shading
+How to do local lighting using deferred rendering in redner.  
+[PyTorch](https://colab.research.google.com/drive/1WISHGzoMGRpdcYOljPpHndNL2tgkUhtJ)
+
 ## Old Tutorials
 ### [[Tutorial 1: optimizing a single triangle]]
 ### [[Tutorial 2: pose estimation]]
