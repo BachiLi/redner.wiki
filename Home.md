@@ -20,7 +20,7 @@ How to do local lighting using deferred rendering in redner.
 ### Physically-based rendering in redner
 How to do physically-based rendering using path tracing in redner.  
 [PyTorch](https://colab.research.google.com/drive/1DHFffk4WfkIor7sQao29YNNDUFbIDTmq)
-
+[TensorFlow](https://colab.research.google.com/drive/1e8iHJg8TI1lOcyvdnBllgpUlnClNx1Rt)
 
 ## Old Tutorials
 ### [[Tutorial 1: optimizing a single triangle]]
