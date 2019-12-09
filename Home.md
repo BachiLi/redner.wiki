@@ -2,27 +2,32 @@
 
 ### [[Installation]]
 ## New Tutorials with Google Colab
-### Hello redner!  
+### Hello redner!
+![hello_redner](https://user-images.githubusercontent.com/951021/70459469-184fe980-1a69-11ea-99b2-44157425c0c0.png)  
 How to load an object and render it in redner.  
 [PyTorch](https://colab.research.google.com/drive/1CmEcEZY6aSHxBxXneUoZbppv0XQhtTol)
 [TensorFlow](https://colab.research.google.com/drive/1_5JHTPv8MP6AOICjfgywFGLunPM7Cxtb)
 
 ### Pose estimation
+![pose_estimation](https://user-images.githubusercontent.com/951021/70459582-53eab380-1a69-11ea-90cf-c9db84b8f86c.png)  
 How to optimize the pose of an object using redner.  
 [PyTorch](https://colab.research.google.com/drive/1mFX-xIajaRBHxpXA6xyulXoilIAKQKqV)
 [TensorFlow](https://colab.research.google.com/drive/1hvAwlqDaSNnnLCDP8WGMpQRdbB37-jtU)
 
 ### Fast local shading
+![fast_local_shading](https://user-images.githubusercontent.com/951021/70459648-7a105380-1a69-11ea-9aa0-7caed57be12b.png)  
 How to do local lighting using deferred rendering in redner.  
 [PyTorch](https://colab.research.google.com/drive/1WISHGzoMGRpdcYOljPpHndNL2tgkUhtJ)
 [TensorFlow](https://colab.research.google.com/drive/12ShZd4uEaKePQzomYfEFLwssKsR-R3AM)
 
 ### Physically-based rendering in redner
+![pathtracing](https://user-images.githubusercontent.com/951021/70459978-2ce0b180-1a6a-11ea-9eb8-5e1d0e8003f7.png)  
 How to do physically-based rendering using path tracing in redner.  
 [PyTorch](https://colab.research.google.com/drive/1DHFffk4WfkIor7sQao29YNNDUFbIDTmq)
 [TensorFlow](https://colab.research.google.com/drive/1e8iHJg8TI1lOcyvdnBllgpUlnClNx1Rt)
 
 ### Materials, textures, and lighting in redner
+![material](https://user-images.githubusercontent.com/951021/70460028-48e45300-1a6a-11ea-8d27-7cd98cfca174.png)  
 Explains redner's material and light source models.  
 [PyTorch](https://colab.research.google.com/drive/1GozZBF4WAX9gr0_Bz2QFut58Fo9kPH7Z)
 
