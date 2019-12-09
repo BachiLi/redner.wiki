@@ -22,6 +22,10 @@ How to do physically-based rendering using path tracing in redner.
 [PyTorch](https://colab.research.google.com/drive/1DHFffk4WfkIor7sQao29YNNDUFbIDTmq)
 [TensorFlow](https://colab.research.google.com/drive/1e8iHJg8TI1lOcyvdnBllgpUlnClNx1Rt)
 
+### Materials, textures, and lighting in redner
+Explains redner's material and light source models.  
+[PyTorch](https://colab.research.google.com/drive/1GozZBF4WAX9gr0_Bz2QFut58Fo9kPH7Z)
+
 ## Documentation
 
 https://redner.readthedocs.io/en/latest/
