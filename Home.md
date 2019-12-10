@@ -34,8 +34,9 @@ Explains redner's material and light source models.
 
 ### Camera models in redner
 ![camera_model](https://user-images.githubusercontent.com/951021/70500379-43215880-1ad0-11ea-85c6-56510c617ee4.png)  
-Explains redner's camera models.
+Explains redner's camera models.  
 [PyTorch](https://colab.research.google.com/drive/1Z9MyKHGSNVNjAJ2GBlyM6PiobpJQqIIS)
+[TensorFlow](https://colab.research.google.com/drive/1pxKVBOZe0Y09qki4L1iKVtjE8HvDDWRo)
 
 ## Documentation
 
