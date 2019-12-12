@@ -5,7 +5,7 @@
 ### Hello redner!
 ![hello_redner](https://user-images.githubusercontent.com/951021/70459469-184fe980-1a69-11ea-99b2-44157425c0c0.png)  
 How to load an object and render it in redner.  
-[PyTorch](https://colab.research.google.com/drive/1CmEcEZY6aSHxBxXneUoZbppv0XQhtTol)
+[PyTorch](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/hello_redner.ipynb)
 [TensorFlow](https://colab.research.google.com/drive/1_5JHTPv8MP6AOICjfgywFGLunPM7Cxtb)
 
 ### Pose estimation
