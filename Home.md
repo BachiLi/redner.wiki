@@ -24,7 +24,7 @@ How to do local lighting using deferred rendering in redner.
 ![pathtracing](https://user-images.githubusercontent.com/951021/70459978-2ce0b180-1a6a-11ea-9eb8-5e1d0e8003f7.png)  
 How to do physically-based rendering using path tracing in redner.  
 [PyTorch](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/pathtracing.ipynb)
-[TensorFlow](https://colab.research.google.com/drive/1e8iHJg8TI1lOcyvdnBllgpUlnClNx1Rt)
+[TensorFlow](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/pathtracing-tensorflow.ipynb)
 
 ### Materials, textures, and lighting in redner
 ![material](https://user-images.githubusercontent.com/951021/70460028-48e45300-1a6a-11ea-8d27-7cd98cfca174.png)  
