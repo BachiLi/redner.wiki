@@ -17,6 +17,11 @@ Now you can clone the redner repository and all the submodules:
 git clone --recursive https://github.com/BachiLi/redner.git
 ```
 
+If you forgot to add `--recursve`, do:
+```
+git submodule update --init --recursive
+```
+
 Next, install using the Python script:
 ```
 python setup.py install
