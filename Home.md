@@ -11,7 +11,7 @@ How to load an object and render it in redner.
 ### Pose estimation
 ![pose_estimation](https://user-images.githubusercontent.com/951021/70459582-53eab380-1a69-11ea-90cf-c9db84b8f86c.png)  
 How to optimize the pose of an object using redner.  
-[PyTorch](https://colab.research.google.com/drive/1mFX-xIajaRBHxpXA6xyulXoilIAKQKqV)
+[PyTorch](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/pose_estimation.ipynb)
 [TensorFlow](https://colab.research.google.com/drive/1hvAwlqDaSNnnLCDP8WGMpQRdbB37-jtU)
 
 ### Fast local shading
