@@ -27,14 +27,14 @@ How to do physically-based rendering using path tracing in redner.
 [TensorFlow](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/pathtracing-tensorflow.ipynb)
 
 ### Materials, textures, and lighting in redner
-![material](https://user-images.githubusercontent.com/951021/70460028-48e45300-1a6a-11ea-8d27-7cd98cfca174.png)  
-Explains redner's material and light source models.  
+![material](https://user-images.githubusercontent.com/951021/70836703-fb434f80-1db5-11ea-880e-0561997b21a0.png)
+  Redner's material and light source models.  
 [PyTorch](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/material_and_lights.ipynb)
 [TensorFlow](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/material_and_lights_tensorflow.ipynb)
 
 ### Camera models in redner
 ![camera_model](https://user-images.githubusercontent.com/951021/70664131-a9b48c80-1c1e-11ea-90f3-7e84d83d952f.png)   
-Explains redner's camera models.  
+Redner's camera models.  
 [PyTorch](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/camera_model.ipynb)
 [TensorFlow](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/camera_model_tensorflow.ipynb)
 
