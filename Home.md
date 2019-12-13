@@ -15,7 +15,7 @@ How to optimize the pose of an object using redner.
 [TensorFlow](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/pose_estimation_tensorflow.ipynb)
 
 ### Fast local shading
-![fast_local_shading](https://user-images.githubusercontent.com/951021/70459648-7a105380-1a69-11ea-9aa0-7caed57be12b.png)  
+![local_shading](https://user-images.githubusercontent.com/951021/70837405-6a21a800-1db8-11ea-80fe-8d5923a2947e.png)  
 How to do local lighting using deferred rendering in redner.  
 [PyTorch](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/fast_local_shading.ipynb)
 [TensorFlow](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/fast_local_shading_tensorflow.ipynb)
