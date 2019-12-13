@@ -20,6 +20,10 @@ How to do local lighting using deferred rendering in redner.
 [PyTorch](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/fast_local_shading.ipynb)
 [TensorFlow](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/fast_local_shading_tensorflow.ipynb)
 
+### Background images and color space
+How to blend the rendering output with a background image, and why you should do it in the linear color space.
+[PyTorch] (https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/background_and_color_space.ipynb)
+
 ### Physically-based rendering in redner
 ![pathtracing](https://user-images.githubusercontent.com/951021/70459978-2ce0b180-1a6a-11ea-9eb8-5e1d0e8003f7.png)  
 How to do physically-based rendering using path tracing in redner.  
