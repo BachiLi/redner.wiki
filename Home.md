@@ -39,7 +39,7 @@ Explains redner's camera models.
 [TensorFlow](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/camera_model_tensorflow.ipynb)
 
 ### Batch rendering
-![batch_rendering_0](https://user-images.githubusercontent.com/951021/70777577-0013ef00-1d35-11ea-9625-9bae06c47d7e.png) ![batch_rendering_1](https://user-images.githubusercontent.com/951021/70777579-01451c00-1d35-11ea-8d83-07e94ed0e7fc.png)  
+![batch_rendering0](https://user-images.githubusercontent.com/951021/70836301-9dface80-1db4-11ea-8405-90dbdcdf4028.png) ![batch_rendering1](https://user-images.githubusercontent.com/951021/70836303-9f2bfb80-1db4-11ea-9f23-ace85faa98c7.png)  
 Batch rendering in redner.  
 [PyTorch](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/batch_rendering.ipynb)
 [TensorFlow](https://colab.research.google.com/github/BachiLi/redner/blob/master/tutorials/batch_rendering_tensorflow.ipynb)
