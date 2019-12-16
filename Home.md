@@ -62,9 +62,5 @@ This tutorial doesn't run on Colab since you'll need to agree with the Basel fac
 https://redner.readthedocs.io/en/latest/
 
 ## Old Tutorials
-### [[[Legacy] Tutorial 1: optimizing a single triangle]]
-### [[[Legacy] Tutorial 2: pose estimation]]
-### [[Tutorial 3: materials and textures]] (WIP)
-### [[[Legacy] Tutorial 4: fast deferred rendering]]
-### [[[Legacy] Tutorial 5: coarse-to-fine estimation]]
-### [[Tutorial 6: adversarial examples]] (WIP)
+
+See the sidebar.
