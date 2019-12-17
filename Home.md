@@ -53,7 +53,7 @@ Batch rendering in redner.
 ### 3DMM face fitting
 ![3dmm](https://user-images.githubusercontent.com/951021/70872537-b5c18680-1f5d-11ea-9e4d-31afa7fa6615.png)  
 How to fit a face to a target image using a PCA-based 3D morphable model.  
-This tutorial doesn't run on Colab since you'll need to agree with the license term of Basel face model.  
+This tutorial doesn't run on Colab since you'll need to agree with license terms of the Basel face model.  
 [PyTorch](https://nbviewer.jupyter.org/github/BachiLi/redner/blob/master/tutorials/3dmm.ipynb)
 [TensorFlow](https://nbviewer.jupyter.org/github/BachiLi/redner/blob/master/tutorials/3dmm_tensorflow.ipynb)
 
